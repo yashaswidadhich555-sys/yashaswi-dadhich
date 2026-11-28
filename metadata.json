@@ -1,0 +1,8 @@
+{
+  "name": "Vespera AI",
+  "description": "Intelligent, private, text-only AI assistant platform developed by Yashaswi Dadhich.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
